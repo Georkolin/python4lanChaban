@@ -1,0 +1,20 @@
+# Віртуальне оточення (твоє прізвище)
+artem_chaban/
+
+# Тимчасові файли Python (кеш)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Файли конфігурації VS Code
+.vscode/
+
+# Результати роботи програми (текстові файли, які створює код)
+lang_list_mod1.txt
+lang_list_mod2.txt
+Steve_Jobs_*.txt
+
+# Системні файли Windows/Mac
+Thumbs.db
+.DS_Store
